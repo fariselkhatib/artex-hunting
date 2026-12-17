@@ -1,0 +1,14 @@
+{"ts": "2026-12-10T08:05:00.000Z", "ip": "10.1.2.3", "app_id": "app-backup", "app_name": "Backup-Agent", "result_code": "0"}
+{"ts": "2026-12-10T08:07:00.000Z", "ip": "10.1.2.9", "app_id": "app-oldrep", "app_name": "Old-Reporting", "result_code": "7000222"}
+{"ts": "2026-12-10T09:05:00.000Z", "ip": "10.1.2.3", "app_id": "app-backup", "app_name": "Backup-Agent", "result_code": "0"}
+{"ts": "2026-12-10T09:07:00.000Z", "ip": "10.1.2.9", "app_id": "app-oldrep", "app_name": "Old-Reporting", "result_code": "7000222"}
+{"ts": "2026-12-10T10:02:00.000Z", "ip": "203.0.113.66", "app_id": "app-crm", "app_name": "CRM-Export", "result_code": "7000215"}
+{"ts": "2026-12-10T10:02:41.000Z", "ip": "203.0.113.66", "app_id": "app-mkt", "app_name": "Marketing-Sync", "result_code": "7000215"}
+{"ts": "2026-12-10T10:03:22.000Z", "ip": "203.0.113.66", "app_id": "app-hr", "app_name": "HR-Connector", "result_code": "7000215"}
+{"ts": "2026-12-10T10:04:03.000Z", "ip": "203.0.113.66", "app_id": "app-bi", "app_name": "BI-Refresh", "result_code": "7000215"}
+{"ts": "2026-12-10T10:04:44.000Z", "ip": "203.0.113.66", "app_id": "app-ticket", "app_name": "Ticketing-Bridge", "result_code": "7000215"}
+{"ts": "2026-12-10T10:05:00.000Z", "ip": "10.1.2.3", "app_id": "app-backup", "app_name": "Backup-Agent", "result_code": "0"}
+{"ts": "2026-12-10T10:06:02.000Z", "ip": "203.0.113.66", "app_id": "app-inv", "app_name": "Invoice-Sync", "result_code": "0"}
+{"ts": "2026-12-10T10:07:00.000Z", "ip": "10.1.2.9", "app_id": "app-oldrep", "app_name": "Old-Reporting", "result_code": "7000222"}
+{"ts": "2026-12-10T11:05:00.000Z", "ip": "10.1.2.3", "app_id": "app-backup", "app_name": "Backup-Agent", "result_code": "0"}
+{"ts": "2026-12-10T11:07:00.000Z", "ip": "10.1.2.9", "app_id": "app-oldrep", "app_name": "Old-Reporting", "result_code": "7000222"}

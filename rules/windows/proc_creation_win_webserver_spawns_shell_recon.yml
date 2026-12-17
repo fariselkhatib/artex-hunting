@@ -1,0 +1,45 @@
+title: Web Server Process Spawns Shell Running Recon or Download Commands
+id: 3a6d006e-bfc2-4151-be63-c724aa58d6b0
+status: test
+description: |
+  Detects IIS or Java application servers launching cmd or PowerShell with discovery or download
+  commands. ARTEX worker agents execute through web shells and command injection, then chain
+  whoami, network discovery, and certutil/curl downloads in quick succession.
+references:
+  - https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/
+  - https://www.ic3.gov/csa/2026/261113.pdf
+author: Faris Elkhatib
+date: 2026-12-16
+tags:
+  - attack.persistence
+  - attack.t1505.003
+  - attack.execution
+  - attack.t1059.003
+logsource:
+  category: process_creation
+  product: windows
+detection:
+  selection_parent:
+    ParentImage|endswith:
+      - '\w3wp.exe'
+      - '\tomcat9.exe'
+      - '\java.exe'
+      - '\php-cgi.exe'
+  selection_child:
+    Image|endswith:
+      - '\cmd.exe'
+      - '\powershell.exe'
+      - '\pwsh.exe'
+  selection_cmd:
+    CommandLine|contains:
+      - 'whoami'
+      - 'ipconfig'
+      - 'net user'
+      - 'nltest'
+      - 'certutil'
+      - 'curl'
+      - 'Invoke-WebRequest'
+  condition: all of selection_*
+falsepositives:
+  - Application health scripts that shell out. These rarely run discovery commands.
+level: high

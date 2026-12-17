@@ -1,0 +1,31 @@
+title: Server Segment Reaching LLM APIs or Known ARTEX LLM Reseller
+id: 423e45a2-8312-4e08-b8a5-2c54391d2789
+status: experimental
+description: |
+  Detects outbound requests to LLM APIs named in the FBI FLASH (including the reseller xcai.pro).
+  ARTEX needs an external model; a compromised server or a self-hosted ARTEX console inside your
+  network will call one. The FBI says to investigate these alongside other suspicious activity,
+  not alone, so this is low severity unless the source is a server with no AI workload.
+references:
+  - https://www.ic3.gov/csa/2026/261113.pdf
+author: Faris Elkhatib
+date: 2026-12-16
+tags:
+  - attack.command-and-control
+  - attack.t1071.001
+logsource:
+  category: proxy
+detection:
+  selection_llm:
+    cs-host:
+      - 'api.anthropic.com'
+      - 'api.deepseek.com'
+      - 'open.bigmodel.cn'
+      - 'api.x.ai'
+      - 'xcai.pro'
+  selection_server:
+    src-segment: 'server'
+  condition: all of selection_*
+falsepositives:
+  - Servers that run sanctioned AI features. Maintain an allowlist of those hosts.
+level: low

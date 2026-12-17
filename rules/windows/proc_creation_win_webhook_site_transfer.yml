@@ -1,0 +1,26 @@
+title: Command-Line Transfer to webhook.site
+id: e1eb5586-7b9d-4c30-b33d-052e3da4e4b1
+status: test
+description: |
+  Detects curl, certutil, or PowerShell talking to webhook.site. Microsoft and the FBI both report
+  ARTEX operators using rotating webhook.site URLs to deliver scripts and return command output.
+references:
+  - https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/
+  - https://www.ic3.gov/csa/2026/261113.pdf
+author: Faris Elkhatib
+date: 2026-12-16
+tags:
+  - attack.exfiltration
+  - attack.t1567
+  - attack.command-and-control
+  - attack.t1105
+logsource:
+  category: process_creation
+  product: windows
+detection:
+  selection:
+    CommandLine|contains: 'webhook.site'
+  condition: selection
+falsepositives:
+  - Developers testing webhooks from a workstation. Should not happen from servers.
+level: high

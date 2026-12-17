@@ -1,0 +1,26 @@
+{
+  "tp": [
+    {
+      "cs-host": "xcai.pro",
+      "src-segment": "server",
+      "c-ip": "10.50.1.20"
+    },
+    {
+      "cs-host": "api.deepseek.com",
+      "src-segment": "server",
+      "c-ip": "10.50.1.21"
+    }
+  ],
+  "fp": [
+    {
+      "cs-host": "api.anthropic.com",
+      "src-segment": "workstation",
+      "c-ip": "10.60.3.44"
+    },
+    {
+      "cs-host": "api.github.com",
+      "src-segment": "server",
+      "c-ip": "10.50.1.20"
+    }
+  ]
+}

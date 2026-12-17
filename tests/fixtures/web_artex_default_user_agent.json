@@ -1,0 +1,41 @@
+{
+  "tp": [
+    {
+      "c-ip": "203.0.113.66",
+      "cs-method": "GET",
+      "cs-uri-stem": "/login",
+      "sc-status": 200,
+      "cs-user-agent": "artex-enrich/1.0"
+    },
+    {
+      "c-ip": "203.0.113.66",
+      "cs-method": "GET",
+      "cs-uri-stem": "/api/docs",
+      "sc-status": 200,
+      "cs-user-agent": "norma/0.3"
+    }
+  ],
+  "fp": [
+    {
+      "c-ip": "198.51.100.4",
+      "cs-method": "GET",
+      "cs-uri-stem": "/",
+      "sc-status": 200,
+      "cs-user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"
+    },
+    {
+      "c-ip": "198.51.100.9",
+      "cs-method": "GET",
+      "cs-uri-stem": "/",
+      "sc-status": 200,
+      "cs-user-agent": "curl/8.5.0"
+    },
+    {
+      "c-ip": "198.51.100.10",
+      "cs-method": "GET",
+      "cs-uri-stem": "/",
+      "sc-status": 200,
+      "cs-user-agent": "Mozilla/5.0 (compatible; abnormal-bot/2.0)"
+    }
+  ]
+}

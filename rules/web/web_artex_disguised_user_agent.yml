@@ -1,0 +1,31 @@
+title: Agentic Scanner User-Agent With "Authorized" or "Security-Scan" Keywords
+id: 9bbf3bd8-cb59-4a61-81f3-c28477a15702
+status: experimental
+description: |
+  The FBI reports that ARTEX operators modify user-agents mid-intrusion, copying the victim's
+  domain name and adding friendly keywords such as "authorized" or "security-scan" to look like
+  sanctioned testing. Real scanners rarely announce themselves this way in the UA string.
+references:
+  - https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures
+author: Faris Elkhatib
+date: 2026-12-16
+tags:
+  - attack.defense-evasion
+  - attack.t1036
+  - attack.reconnaissance
+  - attack.t1595
+logsource:
+  category: webserver
+detection:
+  selection:
+    cs-user-agent|contains:
+      - 'authorized'
+      - 'security-scan'
+      - 'securityscan'
+      - 'pentest'
+  filter_known_scanner:
+    c-ip|startswith: '10.20.30.'
+  condition: selection and not filter_known_scanner
+falsepositives:
+  - Your own vulnerability scanner if it sets a custom UA. Replace the filter range with your scanner's source IPs.
+level: medium

@@ -1,0 +1,27 @@
+{
+  "tp": [
+    {
+      "OperationName": "Add member to role",
+      "InitiatedByType": "app",
+      "InitiatedBy": "Invoice-Sync",
+      "RoleName": "Global Administrator",
+      "Target": "Invoice-Sync"
+    }
+  ],
+  "fp": [
+    {
+      "OperationName": "Add member to role",
+      "InitiatedByType": "user",
+      "InitiatedBy": "it-admin@lab.example",
+      "RoleName": "Global Administrator",
+      "Target": "breakglass@lab.example"
+    },
+    {
+      "OperationName": "Add member to role",
+      "InitiatedByType": "app",
+      "InitiatedBy": "PIM-Automation",
+      "RoleName": "Helpdesk Administrator",
+      "Target": "tier1@lab.example"
+    }
+  ]
+}

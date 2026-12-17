@@ -1,0 +1,7 @@
+indicator,type,confidence,context,source
+artex-enrich/,user-agent-prefix,high when present,ARTEX asset enrichment default UA (short GET per discovered asset; no redirect following),Microsoft Threat Intelligence 2026-11-25
+xcai[.]pro,domain,medium,LLM API reseller; the only domain indicator in the FBI FLASH (South Korea campaign),FBI FLASH-20261113-001
+norma/,user-agent-prefix,high when present,ARTEX agents' built-in web-fetch tool default UA,Microsoft Threat Intelligence 2026-11-25
+webhook[.]site,domain,context only,Rotating endpoints used to deliver scripts and return command output (legitimate service),Microsoft Threat Intelligence 2026-11-25; FBI FLASH-20261113-001
+7000215,entra-error-code,context only,Invalid client secret on service principal sign-in,Microsoft Threat Intelligence 2026-11-25
+7000222,entra-error-code,context only,Expired client secret on service principal sign-in,Microsoft Threat Intelligence 2026-11-25
