@@ -56,39 +56,67 @@ def _allowed(rec: dict, allow_ips: set[str], key: str) -> bool:
 
 # --- 1. Machine-speed web enumeration ----------------------------------------
 
+def _is_client_error(r: dict) -> bool:
+    return 400 <= int(r["status"]) < 500
+
+
 def web_bursts(web: list[dict], allow_ips: set[str] = frozenset(),
-               min_paths: int = 100, min_errors: int = 50) -> list[Finding]:
-    """One client IP hitting 100+ distinct paths with 50+ client errors inside one minute
-    (Microsoft's published threshold). Also reports duplicate requests that land within two
-    seconds of each other, which is what overlapping sub-agents look like."""
-    buckets = defaultdict(list)
+               min_paths: int = 100, min_errors: int = 50,
+               window: timedelta = timedelta(seconds=60)) -> list[Finding]:
+    """One client IP hitting 100+ distinct paths with 50+ client errors inside any 60 seconds
+    (Microsoft's published threshold). Uses a sliding window, so a burst that crosses a minute
+    boundary still counts. Overlapping windows that all meet the threshold are merged into one
+    finding. Also reports duplicate requests that land within two seconds of each other, which
+    is what overlapping sub-agents look like."""
+    by_ip = defaultdict(list)
     for r in web:
         if not _allowed(r, allow_ips, "client_ip"):
-            buckets[(r["client_ip"], ts(r).replace(second=0, microsecond=0))].append(r)
+            by_ip[r["client_ip"]].append(r)
 
     out = []
-    for (ip, minute), recs in sorted(buckets.items(), key=lambda kv: kv[0][1]):
-        paths = {r["path"] for r in recs}
-        errors = sum(1 for r in recs if 400 <= int(r["status"]) < 500)
-        if len(paths) < min_paths or errors < min_errors:
-            continue
+    for ip, recs in by_ip.items():
         recs.sort(key=ts)
-        last_seen, dupes = {}, 0
-        for r in recs:
-            key = (r.get("method", "GET"), r["path"])
-            if key in last_seen and (ts(r) - last_seen[key]).total_seconds() <= 2:
-                dupes += 1
-            last_seen[key] = ts(r)
-        uas = Counter(r.get("user_agent", "") for r in recs)
-        default_ua = any(ua.startswith(ARTEX_DEFAULT_UA_PREFIXES) for ua in uas)
-        out.append(Finding(
-            "web-burst", "high" if default_ua else "medium", ip,
-            _iso(ts(recs[0])), _iso(ts(recs[-1])),
-            f"{len(recs)} requests, {len(paths)} distinct paths, {errors} client errors in one minute",
-            ["T1595.003", "T1190"],
-            {"requests": len(recs), "distinct_paths": len(paths), "client_errors": errors,
-             "near_duplicate_requests": dupes, "user_agents": dict(uas.most_common(3)),
-             "artex_default_ua": default_ua}))
+        times = [ts(r) for r in recs]
+        paths, errors, lo = Counter(), 0, 0
+        episodes = []  # [first_idx, last_idx, peak_paths, peak_errors]
+        for hi, r in enumerate(recs):
+            paths[r["path"]] += 1
+            errors += _is_client_error(r)
+            while times[hi] - times[lo] > window:
+                old = recs[lo]
+                paths[old["path"]] -= 1
+                if not paths[old["path"]]:
+                    del paths[old["path"]]
+                errors -= _is_client_error(old)
+                lo += 1
+            if len(paths) >= min_paths and errors >= min_errors:
+                if episodes and lo <= episodes[-1][1]:
+                    ep = episodes[-1]
+                    ep[1], ep[2], ep[3] = hi, max(ep[2], len(paths)), max(ep[3], errors)
+                else:
+                    episodes.append([lo, hi, len(paths), errors])
+
+        for first, last, peak_paths, peak_errors in episodes:
+            burst = recs[first:last + 1]
+            last_seen, dupes = {}, 0
+            for r in burst:
+                key = (r.get("method", "GET"), r["path"])
+                if key in last_seen and (ts(r) - last_seen[key]).total_seconds() <= 2:
+                    dupes += 1
+                last_seen[key] = ts(r)
+            uas = Counter(r.get("user_agent", "") for r in burst)
+            default_ua = any(ua.startswith(ARTEX_DEFAULT_UA_PREFIXES) for ua in uas)
+            span = int((times[last] - times[first]).total_seconds())
+            out.append(Finding(
+                "web-burst", "high" if default_ua else "medium", ip,
+                _iso(times[first]), _iso(times[last]),
+                f"{len(burst)} requests over {span}s; busiest 60s had {peak_paths} distinct paths "
+                f"and {peak_errors} client errors",
+                ["T1595.003", "T1190"],
+                {"requests": len(burst), "span_seconds": span, "peak_distinct_paths": peak_paths,
+                 "peak_client_errors": peak_errors, "near_duplicate_requests": dupes,
+                 "user_agents": dict(uas.most_common(3)), "artex_default_ua": default_ua}))
+    out.sort(key=lambda f: f.start)
     return out
 
 

@@ -147,3 +147,42 @@ def test_cli(tmp_path):
     assert rc == 0
     data = json.loads(js.read_text())
     assert len(data["findings"]) == 7 and len(data["campaign_links"]) == 1
+
+
+# --- sliding window (issue #1) ---------------------------------------------
+
+def _burst(start_iso, n, ip="203.0.113.50", step_s=0.4, err=True):
+    from datetime import datetime, timedelta
+    t0 = datetime.fromisoformat(start_iso.replace("Z", "+00:00"))
+    return [{"ts": (t0 + timedelta(seconds=i * step_s)).strftime("%Y-%m-%dT%H:%M:%S.%f")[:-3] + "Z",
+             "client_ip": ip, "method": "GET", "path": f"/x{i}", "status": 404 if err else 200,
+             "user_agent": "python-requests/2.32.3"} for i in range(n)]
+
+
+def test_burst_straddling_minute_boundary_is_caught():
+    # 120 paths from 12:00:30 to 12:01:18. Fixed minute buckets would split this 75/45
+    # and never reach 100 paths in either bucket.
+    rows = _burst("2026-12-10T12:00:30Z", 120)
+    f = d.web_bursts(rows)
+    assert len(f) == 1
+    assert f[0].evidence["peak_distinct_paths"] == 120
+    assert f[0].start == "2026-12-10T12:00:30Z"
+
+
+def test_separate_bursts_stay_separate():
+    rows = _burst("2026-12-10T12:00:00Z", 110) + _burst("2026-12-10T12:10:00Z", 110)
+    f = d.web_bursts(rows)
+    assert [x.start for x in f] == ["2026-12-10T12:00:00Z", "2026-12-10T12:10:00Z"]
+
+
+def test_overlapping_windows_merge_into_one_finding():
+    # 300 requests over two minutes: every 60s slice is over threshold, so one finding, not dozens
+    rows = _burst("2026-12-10T12:00:00Z", 300)
+    f = d.web_bursts(rows)
+    assert len(f) == 1 and f[0].evidence["requests"] == 300
+
+
+def test_slow_trickle_does_not_trip_burst():
+    # 120 paths spread over 10 minutes never puts 100 in one 60s window
+    rows = _burst("2026-12-10T12:00:00Z", 120, step_s=5)
+    assert d.web_bursts(rows) == []

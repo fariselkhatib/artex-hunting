@@ -36,7 +36,7 @@ python -m artex_hunt --web web.jsonl --spn spn_signins.jsonl \
 
 It looks for:
 
-- one IP hitting 100+ different paths with 50+ errors in a minute
+- one IP hitting 100+ different paths with 50+ errors in any 60 seconds (sliding window, so a burst that crosses a minute boundary still counts)
 - one IP signing in as 3+ different apps with bad-secret errors (worse if one then works)
 - the same identity adding a credential to an app and then assigning a role within an hour (critical if it's Global Admin or it assigned itself)
 - a web server process running 10+ different commands in 5 minutes
@@ -52,7 +52,7 @@ Field formats are in [docs/schemas.md](docs/schemas.md).
 
 ```
 09:20  high      artex-default-ua        203.0.113.66  14 requests with default UA
-09:21  high      web-burst               203.0.113.66  327 paths, 453 errors in a minute
+09:20  high      web-burst               203.0.113.66  472 requests in 94s, 327 paths in the busiest minute
 09:26  high      webshell-command-chain  WEB-01        13 commands under w3wp.exe in 138s
 09:31  high      secret-sweep            LNX-APP-02    5 kinds of secrets in 188s
 09:40  medium    web-burst               203.0.113.77  new IP, generic UA, same behavior
@@ -71,7 +71,7 @@ python -m pytest -v
 
 A hit means "behaves like an agentic tool," not "this was ARTEX." Red teams and aggressive scanners look the same.
 
-The thresholds are from published guidance, not tuned to any real environment. The minute buckets are fixed, so a burst that straddles two minutes can get split. And if an operator just slows the agent down, the burst detector won't fire. The credential-then-role and secret-sweep checks don't depend on speed, so those are the ones I'd trust most.
+The thresholds are from published guidance, not tuned to any real environment. If an operator just slows the agent down, the burst detector won't fire. The credential-then-role and secret-sweep checks don't depend on speed, so those are the ones I'd trust most.
 
 The test data is built from public reporting, not captured ARTEX traffic.
 
