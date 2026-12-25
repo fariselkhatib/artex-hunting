@@ -1,6 +1,6 @@
 # Agentic intrusion hunt report
 
-Inputs: web (2071 records), spn sign-ins (14 records), audit (4 records), process (43 records)
+Inputs: web (2241 records), spn sign-ins (14 records), audit (4 records), process (43 records)
 
 ## Linked activity
 
@@ -21,6 +21,7 @@ Same entity showing up in more than one detector. Start with these.
 | 2026-12-10T09:40:00Z | medium | web-burst | 203.0.113.77 | 423 requests over 42s; busiest 60s had 298 distinct paths and 397 client errors | T1595.003, T1190 |
 | 2026-12-10T10:02:00Z | high | spn-credential-testing | 203.0.113.66 | Sign-ins for 6 apps from one IP, 5 bad-secret failures, then success as Invoice-Sync | T1078.004, T1110 |
 | 2026-12-10T10:09:12Z | critical | credential-then-role | Invoice-Sync | Invoice-Sync added credentials to Invoice-Sync then assigned Global Administrator to Invoice-Sync 2 min later (self-assignment) | T1098.001, T1098.003 |
+| 2026-12-10T10:30:00Z | medium | slow-enumeration | 203.0.113.88 | 170 requests over 17 min (~10/min); 151 distinct paths and 119 client errors in the busiest 15 min | T1595.003, T1190 |
 
 ## Notes
 

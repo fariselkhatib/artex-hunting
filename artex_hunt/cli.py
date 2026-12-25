@@ -18,13 +18,14 @@ def load_jsonl(path: str | None) -> list[dict]:
 def run(web, signins, audit, proc, allow_ips=frozenset()) -> list[d.Finding]:
     allow = set(allow_ips)
     findings = (d.default_user_agents(web, allow) + d.web_bursts(web, allow)
+                + d.slow_enumeration(web, allow)
                 + d.spn_credential_testing(signins, allow) + d.cred_then_role(audit)
                 + d.webshell_command_chains(proc) + d.secret_sweeps(proc))
     # Corroboration: a burst from an IP that also used an ARTEX default UA (at any point) is
     # no longer "maybe a scanner".
     artex_ips = {f.entity for f in findings if f.detector == "artex-default-ua"}
     for f in findings:
-        if f.detector == "web-burst" and f.entity in artex_ips and f.severity == "medium":
+        if f.detector in ("web-burst", "slow-enumeration") and f.entity in artex_ips and f.severity == "medium":
             f.severity = "high"
             f.evidence["corroborated_by"] = "artex-default-ua"
     return findings

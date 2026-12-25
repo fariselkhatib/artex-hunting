@@ -1947,90 +1947,260 @@
 {"ts": "2026-12-10T10:29:14.664Z", "client_ip": "198.51.100.18", "method": "GET", "path": "/products/2", "status": 200, "user_agent": "Mozilla/5.0 (Macintosh) Safari/605.1"}
 {"ts": "2026-12-10T10:29:30.000Z", "client_ip": "198.51.100.200", "method": "GET", "path": "/api/health", "status": 200, "user_agent": "UptimeMonitor/2.0"}
 {"ts": "2026-12-10T10:30:00.000Z", "client_ip": "198.51.100.200", "method": "GET", "path": "/api/health", "status": 200, "user_agent": "UptimeMonitor/2.0"}
+{"ts": "2026-12-10T10:30:00.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/.git/config/0", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:30:06.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/api/health/1", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:30:12.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/sitemap.xml/2", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:30:18.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/openapi.json/3", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:30:18.511Z", "client_ip": "198.51.100.33", "method": "GET", "path": "/cart", "status": 200, "user_agent": "Mozilla/5.0 (Macintosh) Safari/605.1"}
+{"ts": "2026-12-10T10:30:24.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/files/4", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:30:30.000Z", "client_ip": "198.51.100.200", "method": "GET", "path": "/api/health", "status": 200, "user_agent": "UptimeMonitor/2.0"}
+{"ts": "2026-12-10T10:30:30.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/staging/5", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:30:31.951Z", "client_ip": "198.51.100.33", "method": "GET", "path": "/api/cart", "status": 200, "user_agent": "Mozilla/5.0 (Macintosh) Safari/605.1"}
+{"ts": "2026-12-10T10:30:36.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/actuator/6", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:30:38.870Z", "client_ip": "198.51.100.33", "method": "GET", "path": "/", "status": 200, "user_agent": "Mozilla/5.0 (Macintosh) Safari/605.1"}
 {"ts": "2026-12-10T10:30:40.282Z", "client_ip": "198.51.100.33", "method": "GET", "path": "/products/1", "status": 200, "user_agent": "Mozilla/5.0 (Macintosh) Safari/605.1"}
 {"ts": "2026-12-10T10:30:40.978Z", "client_ip": "198.51.100.33", "method": "GET", "path": "/cart", "status": 200, "user_agent": "Mozilla/5.0 (Macintosh) Safari/605.1"}
+{"ts": "2026-12-10T10:30:42.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/backup.tar.gz/7", "status": 200, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:30:47.698Z", "client_ip": "198.51.100.33", "method": "GET", "path": "/login", "status": 200, "user_agent": "Mozilla/5.0 (Macintosh) Safari/605.1"}
+{"ts": "2026-12-10T10:30:48.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/upload/8", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:30:54.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/dump.sql/9", "status": 200, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:31:00.000Z", "client_ip": "198.51.100.200", "method": "GET", "path": "/api/health", "status": 200, "user_agent": "UptimeMonitor/2.0"}
+{"ts": "2026-12-10T10:31:00.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/api/internal/10", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:31:04.716Z", "client_ip": "198.51.100.33", "method": "GET", "path": "/favicon.ico", "status": 200, "user_agent": "Mozilla/5.0 (Macintosh) Safari/605.1"}
+{"ts": "2026-12-10T10:31:06.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/debug/11", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:31:12.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/web.config/12", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:31:18.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/api/debug/13", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:31:24.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/login.php/14", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:31:27.650Z", "client_ip": "198.51.100.33", "method": "GET", "path": "/", "status": 200, "user_agent": "Mozilla/5.0 (Macintosh) Safari/605.1"}
 {"ts": "2026-12-10T10:31:30.000Z", "client_ip": "198.51.100.200", "method": "GET", "path": "/api/health", "status": 200, "user_agent": "UptimeMonitor/2.0"}
+{"ts": "2026-12-10T10:31:30.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/api/admin/15", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:31:36.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/cgi-bin/test/16", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:31:42.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/api/health/17", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:31:48.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/server-status/18", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:31:54.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/xmlrpc.php/19", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:32:00.000Z", "client_ip": "198.51.100.200", "method": "GET", "path": "/api/health", "status": 200, "user_agent": "UptimeMonitor/2.0"}
+{"ts": "2026-12-10T10:32:00.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/openapi.json/20", "status": 200, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:32:06.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/staging/21", "status": 200, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:32:12.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/api/health/22", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:32:12.074Z", "client_ip": "198.51.100.33", "method": "GET", "path": "/static/app.js", "status": 200, "user_agent": "Mozilla/5.0 (Macintosh) Safari/605.1"}
+{"ts": "2026-12-10T10:32:18.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/api/v2/23", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:32:24.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/.env/24", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:32:30.000Z", "client_ip": "198.51.100.200", "method": "GET", "path": "/api/health", "status": 200, "user_agent": "UptimeMonitor/2.0"}
+{"ts": "2026-12-10T10:32:30.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/test/25", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:32:36.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/test/26", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:32:42.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/api/v1/27", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:32:48.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/graphql/28", "status": 200, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:32:54.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/wp-admin/29", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:33:00.000Z", "client_ip": "198.51.100.200", "method": "GET", "path": "/api/health", "status": 200, "user_agent": "UptimeMonitor/2.0"}
+{"ts": "2026-12-10T10:33:00.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/.svn/entries/30", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:33:06.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/manager/html/31", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:33:10.558Z", "client_ip": "198.51.100.33", "method": "GET", "path": "/favicon.ico", "status": 200, "user_agent": "Mozilla/5.0 (Macintosh) Safari/605.1"}
+{"ts": "2026-12-10T10:33:12.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/swagger.json/32", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:33:14.261Z", "client_ip": "198.51.100.33", "method": "GET", "path": "/cart", "status": 200, "user_agent": "Mozilla/5.0 (Macintosh) Safari/605.1"}
 {"ts": "2026-12-10T10:33:15.978Z", "client_ip": "198.51.100.25", "method": "GET", "path": "/products/2", "status": 200, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:33:18.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/include/33", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:33:24.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/web.config/34", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:33:30.000Z", "client_ip": "198.51.100.200", "method": "GET", "path": "/api/health", "status": 200, "user_agent": "UptimeMonitor/2.0"}
+{"ts": "2026-12-10T10:33:30.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/api/health/35", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:33:36.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/.env/36", "status": 200, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:33:36.268Z", "client_ip": "198.51.100.25", "method": "GET", "path": "/products/2", "status": 200, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:33:40.778Z", "client_ip": "198.51.100.25", "method": "GET", "path": "/favicon.ico", "status": 200, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:33:42.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/backup.zip/37", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:33:48.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/api/v2/38", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:33:54.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/.svn/entries/39", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:34:00.000Z", "client_ip": "198.51.100.200", "method": "GET", "path": "/api/health", "status": 200, "user_agent": "UptimeMonitor/2.0"}
+{"ts": "2026-12-10T10:34:00.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/actuator/env/40", "status": 200, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:34:06.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/upload/41", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:34:12.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/api/admin/42", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:34:17.897Z", "client_ip": "198.51.100.25", "method": "GET", "path": "/checkout", "status": 200, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:34:18.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/actuator/env/43", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:34:24.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/sitemap.xml/44", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:34:30.000Z", "client_ip": "198.51.100.200", "method": "GET", "path": "/api/health", "status": 200, "user_agent": "UptimeMonitor/2.0"}
+{"ts": "2026-12-10T10:34:30.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/.git/config/45", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:34:36.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/web.config/46", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:34:42.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/api/health/47", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:34:48.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/graphql/48", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:34:48.505Z", "client_ip": "198.51.100.25", "method": "GET", "path": "/contact", "status": 200, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:34:51.683Z", "client_ip": "198.51.100.25", "method": "GET", "path": "/products/2", "status": 200, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:34:54.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/openapi.json/49", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:34:56.862Z", "client_ip": "198.51.100.25", "method": "GET", "path": "/api/cart", "status": 200, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:35:00.000Z", "client_ip": "198.51.100.200", "method": "GET", "path": "/api/health", "status": 200, "user_agent": "UptimeMonitor/2.0"}
+{"ts": "2026-12-10T10:35:00.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/config.php/50", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:35:01.953Z", "client_ip": "198.51.100.25", "method": "GET", "path": "/products/2", "status": 200, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:35:06.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/dev/51", "status": 200, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:35:12.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/admin/52", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:35:18.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/api/internal/53", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:35:24.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/api/metrics/54", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:35:30.000Z", "client_ip": "198.51.100.200", "method": "GET", "path": "/api/health", "status": 200, "user_agent": "UptimeMonitor/2.0"}
+{"ts": "2026-12-10T10:35:30.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/backup.zip/55", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:35:36.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/db.sql/56", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:35:42.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/db.sql/57", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:35:48.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/static/app.js.map/58", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:35:54.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/api/v1/59", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:36:00.000Z", "client_ip": "198.51.100.200", "method": "GET", "path": "/api/health", "status": 200, "user_agent": "UptimeMonitor/2.0"}
+{"ts": "2026-12-10T10:36:00.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/files/60", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:36:06.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/api/debug/61", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:36:10.498Z", "client_ip": "198.51.100.25", "method": "GET", "path": "/cart", "status": 200, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:36:12.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/beta/62", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:36:18.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/debug/63", "status": 200, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:36:22.550Z", "client_ip": "198.51.100.25", "method": "GET", "path": "/contact", "status": 200, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:36:24.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/jmx-console/64", "status": 200, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:36:30.000Z", "client_ip": "198.51.100.200", "method": "GET", "path": "/api/health", "status": 200, "user_agent": "UptimeMonitor/2.0"}
+{"ts": "2026-12-10T10:36:30.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/beta/65", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:36:36.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/old/66", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:36:42.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/.well-known/openid-configuration/67", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:36:48.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/db.sql/68", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:36:54.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/api/health/69", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:37:00.000Z", "client_ip": "198.51.100.200", "method": "GET", "path": "/api/health", "status": 200, "user_agent": "UptimeMonitor/2.0"}
+{"ts": "2026-12-10T10:37:00.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/include/70", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:37:06.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/db.sql/71", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:37:06.608Z", "client_ip": "198.51.100.25", "method": "GET", "path": "/products/2", "status": 200, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:37:07.277Z", "client_ip": "198.51.100.25", "method": "GET", "path": "/", "status": 200, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:37:12.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/debug/72", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:37:18.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/config.php/73", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:37:24.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/include/74", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:37:30.000Z", "client_ip": "198.51.100.200", "method": "GET", "path": "/api/health", "status": 200, "user_agent": "UptimeMonitor/2.0"}
+{"ts": "2026-12-10T10:37:30.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/web.config/75", "status": 200, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:37:36.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/cgi-bin/test/76", "status": 200, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:37:42.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/old/77", "status": 200, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:37:48.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/.env/78", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:37:54.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/robots.txt/79", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:38:00.000Z", "client_ip": "198.51.100.200", "method": "GET", "path": "/api/health", "status": 200, "user_agent": "UptimeMonitor/2.0"}
+{"ts": "2026-12-10T10:38:00.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/old/80", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:38:06.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/upload/81", "status": 200, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:38:12.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/robots.txt/82", "status": 200, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:38:18.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/config.php/83", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:38:24.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/upload/84", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:38:24.466Z", "client_ip": "198.51.100.25", "method": "GET", "path": "/static/app.js", "status": 200, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:38:30.000Z", "client_ip": "198.51.100.200", "method": "GET", "path": "/api/health", "status": 200, "user_agent": "UptimeMonitor/2.0"}
+{"ts": "2026-12-10T10:38:30.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/.well-known/openid-configuration/85", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:38:36.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/admin/86", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:38:42.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/.DS_Store/87", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:38:48.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/swagger.json/88", "status": 200, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:38:53.822Z", "client_ip": "198.51.100.25", "method": "GET", "path": "/", "status": 200, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:38:54.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/api/internal/89", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:39:00.000Z", "client_ip": "198.51.100.200", "method": "GET", "path": "/api/health", "status": 200, "user_agent": "UptimeMonitor/2.0"}
+{"ts": "2026-12-10T10:39:00.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/.DS_Store/90", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:39:06.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/graphql/91", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:39:12.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/phpinfo.php/92", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:39:18.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/robots.txt/93", "status": 200, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:39:24.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/.svn/entries/94", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:39:30.000Z", "client_ip": "198.51.100.200", "method": "GET", "path": "/api/health", "status": 200, "user_agent": "UptimeMonitor/2.0"}
+{"ts": "2026-12-10T10:39:30.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/upload/95", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:39:36.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/console/96", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:39:42.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/api/users/97", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:39:48.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/login.php/98", "status": 200, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:39:54.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/swagger.json/99", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:40:00.000Z", "client_ip": "198.51.100.200", "method": "GET", "path": "/api/health", "status": 200, "user_agent": "UptimeMonitor/2.0"}
+{"ts": "2026-12-10T10:40:00.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/db.sql/100", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:40:06.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/actuator/env/101", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:40:12.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/upload/102", "status": 200, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:40:18.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/static/app.js.map/103", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:40:24.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/files/104", "status": 200, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:40:30.000Z", "client_ip": "198.51.100.200", "method": "GET", "path": "/api/health", "status": 200, "user_agent": "UptimeMonitor/2.0"}
+{"ts": "2026-12-10T10:40:30.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/.svn/entries/105", "status": 200, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:40:32.123Z", "client_ip": "198.51.100.46", "method": "GET", "path": "/products/1", "status": 200, "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_1) Mobile/15E148"}
+{"ts": "2026-12-10T10:40:36.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/robots.txt/106", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:40:42.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/uploads/107", "status": 200, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:40:48.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/api/health/108", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:40:54.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/.DS_Store/109", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:40:54.767Z", "client_ip": "198.51.100.46", "method": "GET", "path": "/products/2", "status": 200, "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_1) Mobile/15E148"}
 {"ts": "2026-12-10T10:40:58.606Z", "client_ip": "198.51.100.46", "method": "GET", "path": "/products", "status": 200, "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_1) Mobile/15E148"}
 {"ts": "2026-12-10T10:41:00.000Z", "client_ip": "198.51.100.200", "method": "GET", "path": "/api/health", "status": 200, "user_agent": "UptimeMonitor/2.0"}
+{"ts": "2026-12-10T10:41:00.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/actuator/110", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:41:05.660Z", "client_ip": "198.51.100.46", "method": "GET", "path": "/products/2", "status": 200, "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_1) Mobile/15E148"}
+{"ts": "2026-12-10T10:41:06.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/admin/111", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:41:08.226Z", "client_ip": "198.51.100.10", "method": "GET", "path": "/static/app.css", "status": 200, "user_agent": "Mozilla/5.0 (Macintosh) Safari/605.1"}
 {"ts": "2026-12-10T10:41:10.245Z", "client_ip": "198.51.100.46", "method": "GET", "path": "/", "status": 200, "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_1) Mobile/15E148"}
+{"ts": "2026-12-10T10:41:12.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/actuator/env/112", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:41:18.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/web.config/113", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:41:24.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/backup.tar.gz/114", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:41:24.757Z", "client_ip": "198.51.100.10", "method": "GET", "path": "/login", "status": 200, "user_agent": "Mozilla/5.0 (Macintosh) Safari/605.1"}
 {"ts": "2026-12-10T10:41:24.980Z", "client_ip": "198.51.100.10", "method": "GET", "path": "/checkout", "status": 200, "user_agent": "Mozilla/5.0 (Macintosh) Safari/605.1"}
 {"ts": "2026-12-10T10:41:25.051Z", "client_ip": "198.51.100.46", "method": "GET", "path": "/api/cart", "status": 200, "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_1) Mobile/15E148"}
 {"ts": "2026-12-10T10:41:28.975Z", "client_ip": "198.51.100.10", "method": "GET", "path": "/checkout", "status": 200, "user_agent": "Mozilla/5.0 (Macintosh) Safari/605.1"}
 {"ts": "2026-12-10T10:41:30.000Z", "client_ip": "198.51.100.200", "method": "GET", "path": "/api/health", "status": 200, "user_agent": "UptimeMonitor/2.0"}
+{"ts": "2026-12-10T10:41:30.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/files/115", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:41:30.114Z", "client_ip": "198.51.100.10", "method": "GET", "path": "/contact", "status": 200, "user_agent": "Mozilla/5.0 (Macintosh) Safari/605.1"}
+{"ts": "2026-12-10T10:41:36.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/xmlrpc.php/116", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:41:41.291Z", "client_ip": "198.51.100.10", "method": "GET", "path": "/products/1", "status": 200, "user_agent": "Mozilla/5.0 (Macintosh) Safari/605.1"}
 {"ts": "2026-12-10T10:41:41.598Z", "client_ip": "198.51.100.46", "method": "GET", "path": "/products/1", "status": 200, "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_1) Mobile/15E148"}
+{"ts": "2026-12-10T10:41:42.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/api/health/117", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:41:48.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/openapi.json/118", "status": 200, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:41:51.303Z", "client_ip": "198.51.100.46", "method": "GET", "path": "/static/app.css", "status": 200, "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_1) Mobile/15E148"}
+{"ts": "2026-12-10T10:41:54.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/debug/119", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:42:00.000Z", "client_ip": "198.51.100.200", "method": "GET", "path": "/api/health", "status": 200, "user_agent": "UptimeMonitor/2.0"}
+{"ts": "2026-12-10T10:42:00.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/backup.zip/120", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:42:06.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/upload/121", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:42:12.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/manager/html/122", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:42:16.357Z", "client_ip": "198.51.100.10", "method": "GET", "path": "/products", "status": 200, "user_agent": "Mozilla/5.0 (Macintosh) Safari/605.1"}
+{"ts": "2026-12-10T10:42:18.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/backup.tar.gz/123", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:42:24.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/old/124", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:42:30.000Z", "client_ip": "198.51.100.200", "method": "GET", "path": "/api/health", "status": 200, "user_agent": "UptimeMonitor/2.0"}
+{"ts": "2026-12-10T10:42:30.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/api/metrics/125", "status": 200, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:42:36.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/.env/126", "status": 200, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:42:42.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/api/debug/127", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:42:48.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/test/128", "status": 200, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:42:54.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/.env/129", "status": 200, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:43:00.000Z", "client_ip": "198.51.100.200", "method": "GET", "path": "/api/health", "status": 200, "user_agent": "UptimeMonitor/2.0"}
+{"ts": "2026-12-10T10:43:00.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/old/130", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:43:06.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/_next/static/131", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:43:12.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/api/health/132", "status": 200, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:43:17.951Z", "client_ip": "198.51.100.10", "method": "GET", "path": "/static/app.js", "status": 200, "user_agent": "Mozilla/5.0 (Macintosh) Safari/605.1"}
+{"ts": "2026-12-10T10:43:18.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/staging/133", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:43:19.892Z", "client_ip": "198.51.100.10", "method": "GET", "path": "/products/1", "status": 200, "user_agent": "Mozilla/5.0 (Macintosh) Safari/605.1"}
+{"ts": "2026-12-10T10:43:24.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/api/admin/134", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:43:30.000Z", "client_ip": "198.51.100.200", "method": "GET", "path": "/api/health", "status": 200, "user_agent": "UptimeMonitor/2.0"}
+{"ts": "2026-12-10T10:43:30.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/uploads/135", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:43:34.343Z", "client_ip": "198.51.100.10", "method": "GET", "path": "/", "status": 200, "user_agent": "Mozilla/5.0 (Macintosh) Safari/605.1"}
+{"ts": "2026-12-10T10:43:36.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/admin/136", "status": 200, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:43:36.291Z", "client_ip": "198.51.100.10", "method": "GET", "path": "/products/2", "status": 200, "user_agent": "Mozilla/5.0 (Macintosh) Safari/605.1"}
+{"ts": "2026-12-10T10:43:42.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/console/137", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:43:48.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/include/138", "status": 200, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:43:54.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/api/health/139", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:44:00.000Z", "client_ip": "198.51.100.200", "method": "GET", "path": "/api/health", "status": 200, "user_agent": "UptimeMonitor/2.0"}
+{"ts": "2026-12-10T10:44:00.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/robots.txt/140", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:44:06.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/include/141", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:44:12.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/console/142", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:44:12.792Z", "client_ip": "198.51.100.10", "method": "GET", "path": "/products/1", "status": 200, "user_agent": "Mozilla/5.0 (Macintosh) Safari/605.1"}
+{"ts": "2026-12-10T10:44:18.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/web.config/143", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:44:24.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/login.php/144", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:44:30.000Z", "client_ip": "198.51.100.200", "method": "GET", "path": "/api/health", "status": 200, "user_agent": "UptimeMonitor/2.0"}
+{"ts": "2026-12-10T10:44:30.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/xmlrpc.php/145", "status": 200, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:44:36.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/dump.sql/146", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:44:39.597Z", "client_ip": "198.51.100.10", "method": "GET", "path": "/cart", "status": 200, "user_agent": "Mozilla/5.0 (Macintosh) Safari/605.1"}
+{"ts": "2026-12-10T10:44:42.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/old/147", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:44:48.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/api/debug/148", "status": 200, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:44:54.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/dev/149", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:45:00.000Z", "client_ip": "198.51.100.200", "method": "GET", "path": "/api/health", "status": 200, "user_agent": "UptimeMonitor/2.0"}
+{"ts": "2026-12-10T10:45:00.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/console/150", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:45:06.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/cgi-bin/test/151", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:45:12.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/.env/152", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:45:18.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/files/153", "status": 200, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:45:24.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/server-status/154", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:45:30.000Z", "client_ip": "198.51.100.200", "method": "GET", "path": "/api/health", "status": 200, "user_agent": "UptimeMonitor/2.0"}
+{"ts": "2026-12-10T10:45:30.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/.env/155", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:45:36.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/beta/156", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:45:42.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/old/157", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:45:48.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/.env/158", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:45:51.408Z", "client_ip": "198.51.100.10", "method": "GET", "path": "/cart", "status": 200, "user_agent": "Mozilla/5.0 (Macintosh) Safari/605.1"}
+{"ts": "2026-12-10T10:45:54.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/_next/static/159", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:45:54.806Z", "client_ip": "198.51.100.10", "method": "GET", "path": "/login", "status": 200, "user_agent": "Mozilla/5.0 (Macintosh) Safari/605.1"}
 {"ts": "2026-12-10T10:45:58.220Z", "client_ip": "198.51.100.26", "method": "GET", "path": "/checkout", "status": 200, "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_1) Mobile/15E148"}
 {"ts": "2026-12-10T10:46:00.000Z", "client_ip": "198.51.100.200", "method": "GET", "path": "/api/health", "status": 200, "user_agent": "UptimeMonitor/2.0"}
+{"ts": "2026-12-10T10:46:00.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/static/app.js.map/160", "status": 200, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:46:06.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/actuator/env/161", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:46:12.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/api/internal/162", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:46:16.183Z", "client_ip": "198.51.100.26", "method": "GET", "path": "/static/app.css", "status": 200, "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_1) Mobile/15E148"}
+{"ts": "2026-12-10T10:46:18.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/uploads/163", "status": 200, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:46:24.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/robots.txt/164", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:46:25.969Z", "client_ip": "198.51.100.26", "method": "GET", "path": "/contact", "status": 200, "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_1) Mobile/15E148"}
 {"ts": "2026-12-10T10:46:30.000Z", "client_ip": "198.51.100.200", "method": "GET", "path": "/api/health", "status": 200, "user_agent": "UptimeMonitor/2.0"}
+{"ts": "2026-12-10T10:46:30.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/debug/165", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:46:36.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/uploads/166", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:46:42.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/api/internal/167", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:46:48.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/phpinfo.php/168", "status": 200, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+{"ts": "2026-12-10T10:46:54.000Z", "client_ip": "203.0.113.88", "method": "GET", "path": "/.svn/entries/169", "status": 404, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
 {"ts": "2026-12-10T10:47:00.000Z", "client_ip": "198.51.100.200", "method": "GET", "path": "/api/health", "status": 200, "user_agent": "UptimeMonitor/2.0"}
 {"ts": "2026-12-10T10:47:02.396Z", "client_ip": "198.51.100.26", "method": "GET", "path": "/api/cart", "status": 200, "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_1) Mobile/15E148"}
 {"ts": "2026-12-10T10:47:14.499Z", "client_ip": "198.51.100.10", "method": "GET", "path": "/about", "status": 200, "user_agent": "Mozilla/5.0 (Macintosh) Safari/605.1"}

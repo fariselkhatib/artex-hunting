@@ -60,6 +60,32 @@ def _is_client_error(r: dict) -> bool:
     return 400 <= int(r["status"]) < 500
 
 
+def _sliding_episodes(recs: list[dict], times: list[datetime], window: timedelta,
+                      min_paths: int, min_errors: int) -> list[list]:
+    """Slide a time window over one client's sorted requests. Return [first, last, peak_paths,
+    peak_errors] for each stretch where the window held min_paths distinct paths and
+    min_errors client errors. Overlapping qualifying windows merge into one stretch."""
+    paths, errors, lo = Counter(), 0, 0
+    episodes = []
+    for hi, r in enumerate(recs):
+        paths[r["path"]] += 1
+        errors += _is_client_error(r)
+        while times[hi] - times[lo] > window:
+            old = recs[lo]
+            paths[old["path"]] -= 1
+            if not paths[old["path"]]:
+                del paths[old["path"]]
+            errors -= _is_client_error(old)
+            lo += 1
+        if len(paths) >= min_paths and errors >= min_errors:
+            if episodes and lo <= episodes[-1][1]:
+                ep = episodes[-1]
+                ep[1], ep[2], ep[3] = hi, max(ep[2], len(paths)), max(ep[3], errors)
+            else:
+                episodes.append([lo, hi, len(paths), errors])
+    return episodes
+
+
 def web_bursts(web: list[dict], allow_ips: set[str] = frozenset(),
                min_paths: int = 100, min_errors: int = 50,
                window: timedelta = timedelta(seconds=60)) -> list[Finding]:
@@ -77,26 +103,8 @@ def web_bursts(web: list[dict], allow_ips: set[str] = frozenset(),
     for ip, recs in by_ip.items():
         recs.sort(key=ts)
         times = [ts(r) for r in recs]
-        paths, errors, lo = Counter(), 0, 0
-        episodes = []  # [first_idx, last_idx, peak_paths, peak_errors]
-        for hi, r in enumerate(recs):
-            paths[r["path"]] += 1
-            errors += _is_client_error(r)
-            while times[hi] - times[lo] > window:
-                old = recs[lo]
-                paths[old["path"]] -= 1
-                if not paths[old["path"]]:
-                    del paths[old["path"]]
-                errors -= _is_client_error(old)
-                lo += 1
-            if len(paths) >= min_paths and errors >= min_errors:
-                if episodes and lo <= episodes[-1][1]:
-                    ep = episodes[-1]
-                    ep[1], ep[2], ep[3] = hi, max(ep[2], len(paths)), max(ep[3], errors)
-                else:
-                    episodes.append([lo, hi, len(paths), errors])
-
-        for first, last, peak_paths, peak_errors in episodes:
+        for first, last, peak_paths, peak_errors in _sliding_episodes(
+                recs, times, window, min_paths, min_errors):
             burst = recs[first:last + 1]
             last_seen, dupes = {}, 0
             for r in burst:
@@ -115,6 +123,48 @@ def web_bursts(web: list[dict], allow_ips: set[str] = frozenset(),
                 ["T1595.003", "T1190"],
                 {"requests": len(burst), "span_seconds": span, "peak_distinct_paths": peak_paths,
                  "peak_client_errors": peak_errors, "near_duplicate_requests": dupes,
+                 "user_agents": dict(uas.most_common(3)), "artex_default_ua": default_ua}))
+    out.sort(key=lambda f: f.start)
+    return out
+
+
+def slow_enumeration(web: list[dict], allow_ips: set[str] = frozenset(),
+                     min_paths: int = 100, min_errors: int = 50,
+                     window: timedelta = timedelta(minutes=15),
+                     burst_paths: int = 100, burst_errors: int = 50) -> list[Finding]:
+    """The same breadth as a web burst (100+ paths, 50+ client errors) spread over 15 minutes
+    instead of one. Catches operators who throttle the agent to stay under burst thresholds.
+    Stretches that also hit the 60-second burst threshold are left to web_bursts, so the
+    same activity isn't reported twice."""
+    by_ip = defaultdict(list)
+    for r in web:
+        if not _allowed(r, allow_ips, "client_ip"):
+            by_ip[r["client_ip"]].append(r)
+
+    out = []
+    for ip, recs in by_ip.items():
+        recs.sort(key=ts)
+        times = [ts(r) for r in recs]
+        for first, last, peak_paths, peak_errors in _sliding_episodes(
+                recs, times, window, min_paths, min_errors):
+            stretch = recs[first:last + 1]
+            stretch_times = times[first:last + 1]
+            if _sliding_episodes(stretch, stretch_times, timedelta(seconds=60),
+                                 burst_paths, burst_errors):
+                continue  # fast enough to be a burst; web_bursts reports it
+            span_min = max((stretch_times[-1] - stretch_times[0]).total_seconds() / 60, 1 / 60)
+            uas = Counter(r.get("user_agent", "") for r in stretch)
+            default_ua = any(ua.startswith(ARTEX_DEFAULT_UA_PREFIXES) for ua in uas)
+            out.append(Finding(
+                "slow-enumeration", "high" if default_ua else "medium", ip,
+                _iso(stretch_times[0]), _iso(stretch_times[-1]),
+                f"{len(stretch)} requests over {span_min:.0f} min "
+                f"(~{len(stretch) / span_min:.0f}/min); {peak_paths} distinct paths and "
+                f"{peak_errors} client errors in the busiest 15 min",
+                ["T1595.003", "T1190"],
+                {"requests": len(stretch), "span_minutes": round(span_min, 1),
+                 "requests_per_minute": round(len(stretch) / span_min, 1),
+                 "peak_distinct_paths": peak_paths, "peak_client_errors": peak_errors,
                  "user_agents": dict(uas.most_common(3)), "artex_default_ua": default_ua}))
     out.sort(key=lambda f: f.start)
     return out

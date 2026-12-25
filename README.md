@@ -37,6 +37,7 @@ python -m artex_hunt --web web.jsonl --spn spn_signins.jsonl \
 It looks for:
 
 - one IP hitting 100+ different paths with 50+ errors in any 60 seconds (sliding window, so a burst that crosses a minute boundary still counts)
+- the same breadth spread over 15 minutes, for operators who throttle the agent to stay under the burst threshold
 - one IP signing in as 3+ different apps with bad-secret errors (worse if one then works)
 - the same identity adding a credential to an app and then assigning a role within an hour (critical if it's Global Admin or it assigned itself)
 - a web server process running 10+ different commands in 5 minutes
@@ -48,7 +49,7 @@ Field formats are in [docs/schemas.md](docs/schemas.md).
 
 ## Test scenario
 
-`tools/make_samples.py` builds a fake day (same output every run): about 2,000 normal events, plus an attack where the enrichment pass uses the default UA, then fuzzing with a disguised UA, a web shell on IIS, a secret sweep on Linux, a switch to a new IP, stolen app secrets tried against 6 apps, and the app that worked giving itself Global Admin.
+`tools/make_samples.py` builds a fake day (same output every run): about 2,000 normal events, plus an attack where the enrichment pass uses the default UA, then fuzzing with a disguised UA, a web shell on IIS, a secret sweep on Linux, a switch to a new IP, stolen app secrets tried against 6 apps, the app that worked giving itself Global Admin, and later a throttled scan from a third IP with a normal browser user-agent.
 
 ```
 09:20  high      artex-default-ua        203.0.113.66  14 requests with default UA
@@ -58,6 +59,7 @@ Field formats are in [docs/schemas.md](docs/schemas.md).
 09:40  medium    web-burst               203.0.113.77  new IP, generic UA, same behavior
 10:02  high      spn-credential-testing  203.0.113.66  6 apps, 5 failures, Invoice-Sync worked
 10:09  critical  credential-then-role    Invoice-Sync  gave itself Global Admin 2 min later
+10:30  medium    slow-enumeration        203.0.113.88  170 requests over 17 min, ~10/min
 ```
 
 The normal stuff stays quiet: users browsing, an uptime monitor, an app with a stale secret failing every hour, an admin who adds a credential and assigns a role 3 hours later, IIS log rotation, an admin reading one `.env`. My own scanner (`10.20.30.5`) does trip web-burst until it's allowlisted, which is what should happen. There's a test for each of these. The block above is condensed; the full report is in [docs/sample_report.md](docs/sample_report.md).
@@ -71,7 +73,7 @@ python -m pytest -v
 
 A hit means "behaves like an agentic tool," not "this was ARTEX." Red teams and aggressive scanners look the same.
 
-The thresholds are from published guidance, not tuned to any real environment. If an operator just slows the agent down, the burst detector won't fire. The credential-then-role and secret-sweep checks don't depend on speed, so those are the ones I'd trust most.
+The thresholds are from published guidance, not tuned to any real environment. Slowing the agent down gets past web-burst, and slow-enumeration only covers up to a 15-minute spread, so a patient enough operator still gets under both. The credential-then-role and secret-sweep checks don't depend on speed, so those are the ones I'd trust most.
 
 The test data is built from public reporting, not captured ARTEX traffic.
 

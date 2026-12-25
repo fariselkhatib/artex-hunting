@@ -146,7 +146,7 @@ def test_cli(tmp_path):
                "--allow-ip", SCANNER, "--json", str(js)])
     assert rc == 0
     data = json.loads(js.read_text())
-    assert len(data["findings"]) == 7 and len(data["campaign_links"]) == 1
+    assert len(data["findings"]) == 8 and len(data["campaign_links"]) == 1
 
 
 # --- sliding window (issue #1) ---------------------------------------------
@@ -186,3 +186,37 @@ def test_slow_trickle_does_not_trip_burst():
     # 120 paths spread over 10 minutes never puts 100 in one 60s window
     rows = _burst("2026-12-10T12:00:00Z", 120, step_s=5)
     assert d.web_bursts(rows) == []
+
+
+# --- slow enumeration (issue #2) -------------------------------------------
+
+def test_slow_scan_in_scenario(findings):
+    f = by(findings, "slow-enumeration")
+    assert [x.entity for x in f] == ["203.0.113.88"]
+    assert f[0].severity == "medium"           # ordinary browser UA, behavior only
+    assert f[0].evidence["requests_per_minute"] < 20
+
+
+def test_slow_detector_does_not_double_report_bursts(findings):
+    slow = {f.entity for f in by(findings, "slow-enumeration")}
+    assert not slow & {"203.0.113.66", "203.0.113.77"}
+
+
+def test_trickle_missed_by_burst_is_caught_by_slow():
+    rows = _burst("2026-12-10T12:00:00Z", 120, step_s=5)   # 120 paths over 10 minutes
+    assert d.web_bursts(rows) == []
+    f = d.slow_enumeration(rows)
+    assert len(f) == 1 and f[0].evidence["peak_distinct_paths"] == 120
+
+
+def test_slow_thresholds():
+    assert d.slow_enumeration(_burst("2026-12-10T12:00:00Z", 99, step_s=5)) == []
+    # 100 paths but spread over 50 minutes never puts 100 in one 15-minute window
+    assert d.slow_enumeration(_burst("2026-12-10T12:00:00Z", 100, step_s=30)) == []
+
+
+def test_slow_scan_with_default_ua_is_high():
+    rows = _burst("2026-12-10T12:00:00Z", 120, step_s=5)
+    for r in rows:
+        r["user_agent"] = "norma/0.3"
+    assert d.slow_enumeration(rows)[0].severity == "high"

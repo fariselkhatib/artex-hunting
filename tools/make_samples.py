@@ -8,7 +8,8 @@ Scenario (all times UTC, 2026-12-10, fictional org lab.example, documentation IP
   Attack:  09:20 ARTEX enrichment UA from 203.0.113.66, 09:21 machine-speed fuzzing with a
            disguised UA, 09:26 web shell command chain on WEB-01, 09:31 secret sweep on LNX-APP-02,
            09:40 rotated IP 203.0.113.77 resumes fuzzing, 10:02 stolen app secrets tested across
-           6 apps (one works), 10:09 credential added to the app, 10:11 app grants itself Global Admin.
+           6 apps (one works), 10:09 credential added to the app, 10:11 app grants itself Global Admin,
+           10:30 a throttled scan from 203.0.113.88 (one request every 6s, normal browser UA).
 """
 from __future__ import annotations
 
@@ -75,6 +76,11 @@ def web_log():
     rows.append(dict(ts=iso(t(9, 25, 30)), client_ip="203.0.113.66", method="POST", path="/api/upload",
                      status=200, user_agent="Mozilla/5.0 lab.example-authorized-security-scan"))
     fuzz("203.0.113.77", 9, 40, 380, "python-requests/2.32.3")  # IP and UA rotated
+    # Throttled agent: same breadth, one request every 6s, ordinary browser UA
+    for k in range(170):
+        rows.append(dict(ts=iso(t(10, 30, k * 6.0)), client_ip="203.0.113.88", method="GET",
+                         path=f"{rng.choice(WORDLIST)}/{k}", status=404 if rng.random() < 0.8 else 200,
+                         user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"))
     return sorted(rows, key=lambda r: r["ts"])
 
 
