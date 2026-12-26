@@ -45,7 +45,7 @@ It looks for:
 
 The thresholds mostly come from Microsoft's hunting guidance. It also counts near-duplicate requests in a burst (same path twice within 2 seconds), which is what you get when two sub-agents overlap. And if an IP shows up in more than one detector, the report groups it, so the web scan and the app login from the same IP read as one campaign instead of separate alerts.
 
-Field formats are in [docs/schemas.md](docs/schemas.md).
+Field formats are in [docs/schemas.md](docs/schemas.md). Splunk versions of web-burst, slow-enumeration and spn-credential-testing are in [docs/splunk.md](docs/splunk.md), with a test that keeps their thresholds in sync with the Python.
 
 ## Test scenario
 
